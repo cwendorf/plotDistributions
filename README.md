@@ -10,7 +10,7 @@
 
 `plotDistributions` is a small R package for plotting the probability density and cumulative distribution functions for various continuous distributions. It provides functionality to highlight probabilities and display critical values.
 
-![Screenshot of plotDistributions Output](./docs/vignettes/figures/CoverImage.jpg)
+![Screenshot of plotDistributions Output](./docs/articles/figures/CoverImage.jpg)
 
 ### Installation
 
@@ -33,8 +33,8 @@ source("https://raw.githubusercontent.com/cwendorf/plotDistributions/main/source
 This package includes the following documentation:
 
 - [Introduction](./docs/README.md):  Overview of the package and links to all resources.
-- [Reference](./docs/man/README.md): Documentation for all exported functions, including usage, arguments, and return values.
-- [Articles](./docs/vignettes/README.md): Examples demonstrating how to use the package.
+- [Reference](./docs/reference/README.md): Documentation for all exported functions, including usage, arguments, and return values.
+- [Articles](./docs/articles/README.md): Examples demonstrating how to use the package.
 
 ### Citation
 

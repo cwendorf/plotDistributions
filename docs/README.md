@@ -13,9 +13,9 @@ Understanding a probability distribution can require examining its density, cumu
 
 `plotDistributions` plots probability density or mass functions and cumulative distribution functions for continuous and discrete distributions. Its tools can highlight probabilities and display critical values.
 
-![Screenshot of plotDistributions Output](./vignettes/figures/CoverImage.jpg)
+![Screenshot of plotDistributions Output](./articles/figures/CoverImage.jpg)
 
 ### Resources
 
-- [Reference](./man/README.md): Documentation for all exported functions, including usage, arguments, and return values.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use the package.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, and return values.
+- [Articles](./articles/README.md): Examples demonstrating how to use the package.
