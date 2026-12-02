@@ -36,7 +36,7 @@ In these examples, `ncp` is the noncentrality parameter. When `ncp = 0`, the dis
 ### Probability Density Function
 
 Get noncentral beta Probability Density Function plots using `ncp` in `params`.
-```{r,nbetaPDF}
+```{r,nbetaPDF, fig.alt="Probability Density Function"}
 beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4))
 beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), limits = c(.2, .6))
 beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), probs = c(.2, .8))
@@ -45,7 +45,7 @@ beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get noncentral beta Cumulative Distribution Function plots using `ncp` in `params`.
-```{r,nbetaCDF}
+```{r,nbetaCDF, fig.alt="Cumulative Distribution Function"}
 beta.cdf(params = c(shape1 = 3, shape2 = 8, ncp = 4))
 beta.cdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), limits = c(.2, .6))
 beta.cdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), probs = c(.2, .8))

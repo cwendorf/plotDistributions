@@ -22,19 +22,19 @@ Get noncentral F Probability Density Function plots using `ncp` in
 f.pdf(params = c(df1 = 5, df2 = 20, ncp = 3))
 ```
 
-![](figures/nfPDF-1.png)<!-- -->
+![Probability Density Function](figures/nfPDF-1.png)<!-- -->
 
 ``` r
 f.pdf(params = c(df1 = 5, df2 = 20, ncp = 3), limits = c(.8, 2.5))
 ```
 
-![](figures/nfPDF-2.png)<!-- -->
+![Probability Density Function](figures/nfPDF-2.png)<!-- -->
 
 ``` r
 f.pdf(params = c(df1 = 5, df2 = 20, ncp = 3), probs = c(.2, .8))
 ```
 
-![](figures/nfPDF-3.png)<!-- -->
+![Probability Density Function](figures/nfPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -45,16 +45,16 @@ Get noncentral F Cumulative Distribution Function plots using `ncp` in
 f.cdf(params = c(df1 = 5, df2 = 20, ncp = 3))
 ```
 
-![](figures/nfCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/nfCDF-1.png)<!-- -->
 
 ``` r
 f.cdf(params = c(df1 = 5, df2 = 20, ncp = 3), limits = c(.8, 2.5))
 ```
 
-![](figures/nfCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/nfCDF-2.png)<!-- -->
 
 ``` r
 f.cdf(params = c(df1 = 5, df2 = 20, ncp = 3), probs = c(.2, .8))
 ```
 
-![](figures/nfCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/nfCDF-3.png)<!-- -->

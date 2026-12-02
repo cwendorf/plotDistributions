@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 hyper.pdf(params = c(m = 20, n = 30, k = 10))
 ```
 
-![](figures/hyperPDF-1.png)<!-- -->
+![Probability Density Function](figures/hyperPDF-1.png)<!-- -->
 
 ``` r
 hyper.pdf(params = c(m = 20, n = 30, k = 10), limits = c(2, 6))
 ```
 
-![](figures/hyperPDF-2.png)<!-- -->
+![Probability Density Function](figures/hyperPDF-2.png)<!-- -->
 
 ``` r
 hyper.pdf(params = c(m = 20, n = 30, k = 10), probs = c(.2, .8))
 ```
 
-![](figures/hyperPDF-3.png)<!-- -->
+![Probability Density Function](figures/hyperPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 hyper.cdf(params = c(m = 20, n = 30, k = 10))
 ```
 
-![](figures/hyperCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/hyperCDF-1.png)<!-- -->
 
 ``` r
 hyper.cdf(params = c(m = 20, n = 30, k = 10), limits = c(2, 6))
 ```
 
-![](figures/hyperCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/hyperCDF-2.png)<!-- -->
 
 ``` r
 hyper.cdf(params = c(m = 20, n = 30, k = 10), probs = c(.2, .8))
 ```
 
-![](figures/hyperCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/hyperCDF-3.png)<!-- -->

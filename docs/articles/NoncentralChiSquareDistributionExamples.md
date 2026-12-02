@@ -22,19 +22,19 @@ in `params`.
 chisq.pdf(params = c(df = 8, ncp = 4))
 ```
 
-![](figures/nchisqPDF-1.png)<!-- -->
+![Probability Density Function](figures/nchisqPDF-1.png)<!-- -->
 
 ``` r
 chisq.pdf(params = c(df = 8, ncp = 4), limits = c(6, 14))
 ```
 
-![](figures/nchisqPDF-2.png)<!-- -->
+![Probability Density Function](figures/nchisqPDF-2.png)<!-- -->
 
 ``` r
 chisq.pdf(params = c(df = 8, ncp = 4), probs = c(.2, .8))
 ```
 
-![](figures/nchisqPDF-3.png)<!-- -->
+![Probability Density Function](figures/nchisqPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -45,16 +45,16 @@ Get noncentral chi-square Cumulative Distribution Function plots using
 chisq.cdf(params = c(df = 8, ncp = 4))
 ```
 
-![](figures/nchisqCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/nchisqCDF-1.png)<!-- -->
 
 ``` r
 chisq.cdf(params = c(df = 8, ncp = 4), limits = c(6, 14))
 ```
 
-![](figures/nchisqCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/nchisqCDF-2.png)<!-- -->
 
 ``` r
 chisq.cdf(params = c(df = 8, ncp = 4), probs = c(.2, .8))
 ```
 
-![](figures/nchisqCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/nchisqCDF-3.png)<!-- -->

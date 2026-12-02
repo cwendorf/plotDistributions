@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 lnorm.pdf(params = c(meanlog = 0, sdlog = 1))
 ```
 
-![](figures/lnormPDF-1.png)<!-- -->
+![Probability Density Function](figures/lnormPDF-1.png)<!-- -->
 
 ``` r
 lnorm.pdf(params = c(meanlog = 0, sdlog = 1), limits = c(.5, 2))
 ```
 
-![](figures/lnormPDF-2.png)<!-- -->
+![Probability Density Function](figures/lnormPDF-2.png)<!-- -->
 
 ``` r
 lnorm.pdf(params = c(meanlog = 0, sdlog = 1), probs = c(.2, .8))
 ```
 
-![](figures/lnormPDF-3.png)<!-- -->
+![Probability Density Function](figures/lnormPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 lnorm.cdf(params = c(meanlog = 0, sdlog = 1))
 ```
 
-![](figures/lnormCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/lnormCDF-1.png)<!-- -->
 
 ``` r
 lnorm.cdf(params = c(meanlog = 0, sdlog = 1), limits = c(.5, 2))
 ```
 
-![](figures/lnormCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/lnormCDF-2.png)<!-- -->
 
 ``` r
 lnorm.cdf(params = c(meanlog = 0, sdlog = 1), probs = c(.2, .8))
 ```
 
-![](figures/lnormCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/lnormCDF-3.png)<!-- -->

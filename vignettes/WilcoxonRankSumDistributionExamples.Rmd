@@ -35,7 +35,7 @@ revised_toc(thisfile, base_level = 3, toc_depth = 1)
 ### Probability Density Function
 
 Get Probability Density Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,wilcoxPDF}
+```{r,wilcoxPDF, fig.alt="Probability Density Function"}
 wilcox.pdf(params = c(m = 6, n = 7))
 wilcox.pdf(params = c(m = 6, n = 7), limits = c(10, 25))
 wilcox.pdf(params = c(m = 6, n = 7), probs = c(.2, .8))
@@ -44,7 +44,7 @@ wilcox.pdf(params = c(m = 6, n = 7), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get Cumulative Distribution Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,wilcoxCDF}
+```{r,wilcoxCDF, fig.alt="Cumulative Distribution Function"}
 wilcox.cdf(params = c(m = 6, n = 7))
 wilcox.cdf(params = c(m = 6, n = 7), limits = c(10, 25))
 wilcox.cdf(params = c(m = 6, n = 7), probs = c(.2, .8))

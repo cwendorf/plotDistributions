@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 signrank.pdf(params = c(n = 8))
 ```
 
-![](figures/signrankPDF-1.png)<!-- -->
+![Probability Density Function](figures/signrankPDF-1.png)<!-- -->
 
 ``` r
 signrank.pdf(params = c(n = 8), limits = c(8, 20))
 ```
 
-![](figures/signrankPDF-2.png)<!-- -->
+![Probability Density Function](figures/signrankPDF-2.png)<!-- -->
 
 ``` r
 signrank.pdf(params = c(n = 8), probs = c(.2, .8))
 ```
 
-![](figures/signrankPDF-3.png)<!-- -->
+![Probability Density Function](figures/signrankPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 signrank.cdf(params = c(n = 8))
 ```
 
-![](figures/signrankCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/signrankCDF-1.png)<!-- -->
 
 ``` r
 signrank.cdf(params = c(n = 8), limits = c(8, 20))
 ```
 
-![](figures/signrankCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/signrankCDF-2.png)<!-- -->
 
 ``` r
 signrank.cdf(params = c(n = 8), probs = c(.2, .8))
 ```
 
-![](figures/signrankCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/signrankCDF-3.png)<!-- -->

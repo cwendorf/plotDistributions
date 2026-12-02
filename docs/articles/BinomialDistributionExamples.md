@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 binom.pdf(params = c(size = 10, prob = .4))
 ```
 
-![](figures/binomPDF-1.png)<!-- -->
+![Probability Density Function](figures/binomPDF-1.png)<!-- -->
 
 ``` r
 binom.pdf(params = c(size = 10, prob = .4), limits = c(4, 7))
 ```
 
-![](figures/binomPDF-2.png)<!-- -->
+![Probability Density Function](figures/binomPDF-2.png)<!-- -->
 
 ``` r
 binom.pdf(params = c(size = 10, prob = .4), probs = c(.2, .8))
 ```
 
-![](figures/binomPDF-3.png)<!-- -->
+![Probability Density Function](figures/binomPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 binom.cdf(params = c(size = 10, prob = .4))
 ```
 
-![](figures/binomCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/binomCDF-1.png)<!-- -->
 
 ``` r
 binom.cdf(params = c(size = 10, prob = .4), limits = c(4, 7))
 ```
 
-![](figures/binomCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/binomCDF-2.png)<!-- -->
 
 ``` r
 binom.cdf(params = c(size = 10, prob = .4), probs = c(.2, .8))
 ```
 
-![](figures/binomCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/binomCDF-3.png)<!-- -->

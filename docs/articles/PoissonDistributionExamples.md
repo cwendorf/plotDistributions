@@ -16,13 +16,13 @@ limits, and probability limits, respectively.
 pois.pdf(params = c(lambda = 4))
 ```
 
-![](figures/poisPDF-1.png)<!-- -->
+![Probability Density Function](figures/poisPDF-1.png)<!-- -->
 
 ``` r
 pois.pdf(params = c(lambda = 4), limits = c(2, 6))
 ```
 
-![](figures/poisPDF-2.png)<!-- -->
+![Probability Density Function](figures/poisPDF-2.png)<!-- -->
 
 ``` r
 pois.pdf(params = c(lambda = 4), probs = c(.2, .8))
@@ -37,13 +37,13 @@ numeric limits, and probability limits, respectively.
 pois.cdf(params = c(lambda = 4))
 ```
 
-![](figures/poisCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/poisCDF-1.png)<!-- -->
 
 ``` r
 pois.cdf(params = c(lambda = 4), limits = c(2, 6))
 ```
 
-![](figures/poisCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/poisCDF-2.png)<!-- -->
 
 ``` r
 pois.cdf(params = c(lambda = 4), probs = c(.2, .8))

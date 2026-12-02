@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 cauchy.pdf(params = c(location = 0, scale = 1))
 ```
 
-![](figures/cauchyPDF-1.png)<!-- -->
+![Probability Density Function](figures/cauchyPDF-1.png)<!-- -->
 
 ``` r
 cauchy.pdf(params = c(location = 0, scale = 1), limits = c(-1, 1))
 ```
 
-![](figures/cauchyPDF-2.png)<!-- -->
+![Probability Density Function](figures/cauchyPDF-2.png)<!-- -->
 
 ``` r
 cauchy.pdf(params = c(location = 0, scale = 1), probs = c(.2, .8))
 ```
 
-![](figures/cauchyPDF-3.png)<!-- -->
+![Probability Density Function](figures/cauchyPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 cauchy.cdf(params = c(location = 0, scale = 1))
 ```
 
-![](figures/cauchyCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/cauchyCDF-1.png)<!-- -->
 
 ``` r
 cauchy.cdf(params = c(location = 0, scale = 1), limits = c(-1, 1))
 ```
 
-![](figures/cauchyCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/cauchyCDF-2.png)<!-- -->
 
 ``` r
 cauchy.cdf(params = c(location = 0, scale = 1), probs = c(.2, .8))
 ```
 
-![](figures/cauchyCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/cauchyCDF-3.png)<!-- -->

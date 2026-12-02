@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 t.pdf(params=c(df=5))
 ```
 
-![](figures/tPDF-1.png)<!-- -->
+![Probability Density Function](figures/tPDF-1.png)<!-- -->
 
 ``` r
 t.pdf(params=c(df=5),limits=c(1))
 ```
 
-![](figures/tPDF-2.png)<!-- -->
+![Probability Density Function](figures/tPDF-2.png)<!-- -->
 
 ``` r
 t.pdf(params=c(df=5),probs=c(.025,.975))
 ```
 
-![](figures/tPDF-3.png)<!-- -->
+![Probability Density Function](figures/tPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 t.cdf(params=c(df=5))
 ```
 
-![](figures/tCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/tCDF-1.png)<!-- -->
 
 ``` r
 t.cdf(params=c(df=5),limits=c(1))
 ```
 
-![](figures/tCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/tCDF-2.png)<!-- -->
 
 ``` r
 t.cdf(params=c(df=5),probs=c(.025,.975))
 ```
 
-![](figures/tCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/tCDF-3.png)<!-- -->

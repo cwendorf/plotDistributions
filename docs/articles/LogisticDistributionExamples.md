@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 logis.pdf(params = c(location = 0, scale = 1))
 ```
 
-![](figures/logisPDF-1.png)<!-- -->
+![Probability Density Function](figures/logisPDF-1.png)<!-- -->
 
 ``` r
 logis.pdf(params = c(location = 0, scale = 1), limits = c(-1, 1))
 ```
 
-![](figures/logisPDF-2.png)<!-- -->
+![Probability Density Function](figures/logisPDF-2.png)<!-- -->
 
 ``` r
 logis.pdf(params = c(location = 0, scale = 1), probs = c(.2, .8))
 ```
 
-![](figures/logisPDF-3.png)<!-- -->
+![Probability Density Function](figures/logisPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 logis.cdf(params = c(location = 0, scale = 1))
 ```
 
-![](figures/logisCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/logisCDF-1.png)<!-- -->
 
 ``` r
 logis.cdf(params = c(location = 0, scale = 1), limits = c(-1, 1))
 ```
 
-![](figures/logisCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/logisCDF-2.png)<!-- -->
 
 ``` r
 logis.cdf(params = c(location = 0, scale = 1), probs = c(.2, .8))
 ```
 
-![](figures/logisCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/logisCDF-3.png)<!-- -->

@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 beta.pdf(params = c(shape1 = 2, shape2 = 5))
 ```
 
-![](figures/betaPDF-1.png)<!-- -->
+![Probability Density Function](figures/betaPDF-1.png)<!-- -->
 
 ``` r
 beta.pdf(params = c(shape1 = 2, shape2 = 5), limits = c(.2, .6))
 ```
 
-![](figures/betaPDF-2.png)<!-- -->
+![Probability Density Function](figures/betaPDF-2.png)<!-- -->
 
 ``` r
 beta.pdf(params = c(shape1 = 2, shape2 = 5), probs = c(.2, .8))
 ```
 
-![](figures/betaPDF-3.png)<!-- -->
+![Probability Density Function](figures/betaPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 beta.cdf(params = c(shape1 = 2, shape2 = 5))
 ```
 
-![](figures/betaCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/betaCDF-1.png)<!-- -->
 
 ``` r
 beta.cdf(params = c(shape1 = 2, shape2 = 5), limits = c(.2, .6))
 ```
 
-![](figures/betaCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/betaCDF-2.png)<!-- -->
 
 ``` r
 beta.cdf(params = c(shape1 = 2, shape2 = 5), probs = c(.2, .8))
 ```
 
-![](figures/betaCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/betaCDF-3.png)<!-- -->

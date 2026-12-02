@@ -22,19 +22,19 @@ Get noncentral Student’s t Probability Density Function plots using
 t.pdf(params = c(df = 15, ncp = 2))
 ```
 
-![](figures/ntPDF-1.png)<!-- -->
+![Probability Density Function](figures/ntPDF-1.png)<!-- -->
 
 ``` r
 t.pdf(params = c(df = 15, ncp = 2), limits = c(0, 3))
 ```
 
-![](figures/ntPDF-2.png)<!-- -->
+![Probability Density Function](figures/ntPDF-2.png)<!-- -->
 
 ``` r
 t.pdf(params = c(df = 15, ncp = 2), probs = c(.2, .8))
 ```
 
-![](figures/ntPDF-3.png)<!-- -->
+![Probability Density Function](figures/ntPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -45,16 +45,16 @@ Get noncentral Student’s t Cumulative Distribution Function plots using
 t.cdf(params = c(df = 15, ncp = 2))
 ```
 
-![](figures/ntCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/ntCDF-1.png)<!-- -->
 
 ``` r
 t.cdf(params = c(df = 15, ncp = 2), limits = c(0, 3))
 ```
 
-![](figures/ntCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/ntCDF-2.png)<!-- -->
 
 ``` r
 t.cdf(params = c(df = 15, ncp = 2), probs = c(.2, .8))
 ```
 
-![](figures/ntCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/ntCDF-3.png)<!-- -->

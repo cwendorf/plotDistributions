@@ -16,13 +16,13 @@ limits, and probability limits, respectively.
 unif.pdf(params = c(min = 0, max = 1))
 ```
 
-![](figures/unifPDF-1.png)<!-- -->
+![Probability Density Function](figures/unifPDF-1.png)<!-- -->
 
 ``` r
 unif.pdf(params = c(min = 0, max = 1), limits = c(.2, .8))
 ```
 
-![](figures/unifPDF-2.png)<!-- -->
+![Probability Density Function](figures/unifPDF-2.png)<!-- -->
 
 ``` r
 unif.pdf(params = c(min = 0, max = 1), probs = c(.2, .8))
@@ -37,13 +37,13 @@ numeric limits, and probability limits, respectively.
 unif.cdf(params = c(min = 0, max = 1))
 ```
 
-![](figures/unifCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/unifCDF-1.png)<!-- -->
 
 ``` r
 unif.cdf(params = c(min = 0, max = 1), limits = c(.2, .8))
 ```
 
-![](figures/unifCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/unifCDF-2.png)<!-- -->
 
 ``` r
 unif.cdf(params = c(min = 0, max = 1), probs = c(.2, .8))

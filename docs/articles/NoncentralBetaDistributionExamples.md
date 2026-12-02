@@ -24,19 +24,19 @@ Get noncentral beta Probability Density Function plots using `ncp` in
 beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4))
 ```
 
-![](figures/nbetaPDF-1.png)<!-- -->
+![Probability Density Function](figures/nbetaPDF-1.png)<!-- -->
 
 ``` r
 beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), limits = c(.2, .6))
 ```
 
-![](figures/nbetaPDF-2.png)<!-- -->
+![Probability Density Function](figures/nbetaPDF-2.png)<!-- -->
 
 ``` r
 beta.pdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), probs = c(.2, .8))
 ```
 
-![](figures/nbetaPDF-3.png)<!-- -->
+![Probability Density Function](figures/nbetaPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -47,16 +47,16 @@ in `params`.
 beta.cdf(params = c(shape1 = 3, shape2 = 8, ncp = 4))
 ```
 
-![](figures/nbetaCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/nbetaCDF-1.png)<!-- -->
 
 ``` r
 beta.cdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), limits = c(.2, .6))
 ```
 
-![](figures/nbetaCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/nbetaCDF-2.png)<!-- -->
 
 ``` r
 beta.cdf(params = c(shape1 = 3, shape2 = 8, ncp = 4), probs = c(.2, .8))
 ```
 
-![](figures/nbetaCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/nbetaCDF-3.png)<!-- -->

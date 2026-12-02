@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 geom.pdf(params = c(prob = .3))
 ```
 
-![](figures/geomPDF-1.png)<!-- -->
+![Probability Density Function](figures/geomPDF-1.png)<!-- -->
 
 ``` r
 geom.pdf(params = c(prob = .3), limits = c(1, 5))
 ```
 
-![](figures/geomPDF-2.png)<!-- -->
+![Probability Density Function](figures/geomPDF-2.png)<!-- -->
 
 ``` r
 geom.pdf(params = c(prob = .3), probs = c(.2, .8))
 ```
 
-![](figures/geomPDF-3.png)<!-- -->
+![Probability Density Function](figures/geomPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 geom.cdf(params = c(prob = .3))
 ```
 
-![](figures/geomCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/geomCDF-1.png)<!-- -->
 
 ``` r
 geom.cdf(params = c(prob = .3), limits = c(1, 5))
 ```
 
-![](figures/geomCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/geomCDF-2.png)<!-- -->
 
 ``` r
 geom.cdf(params = c(prob = .3), probs = c(.2, .8))
 ```
 
-![](figures/geomCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/geomCDF-3.png)<!-- -->

@@ -35,7 +35,7 @@ revised_toc(thisfile, base_level = 3, toc_depth = 1)
 ### Probability Density Function
 
 Get Probability Density Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,signrankPDF}
+```{r,signrankPDF, fig.alt="Probability Density Function"}
 signrank.pdf(params = c(n = 8))
 signrank.pdf(params = c(n = 8), limits = c(8, 20))
 signrank.pdf(params = c(n = 8), probs = c(.2, .8))
@@ -44,7 +44,7 @@ signrank.pdf(params = c(n = 8), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get Cumulative Distribution Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,signrankCDF}
+```{r,signrankCDF, fig.alt="Cumulative Distribution Function"}
 signrank.cdf(params = c(n = 8))
 signrank.cdf(params = c(n = 8), limits = c(8, 20))
 signrank.cdf(params = c(n = 8), probs = c(.2, .8))

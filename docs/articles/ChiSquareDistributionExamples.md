@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 chisq.pdf(params=c(df=10))
 ```
 
-![](figures/chisqPDF-1.png)<!-- -->
+![Probability Density Function](figures/chisqPDF-1.png)<!-- -->
 
 ``` r
 chisq.pdf(params=c(df=10),limits=c(10))
 ```
 
-![](figures/chisqPDF-2.png)<!-- -->
+![Probability Density Function](figures/chisqPDF-2.png)<!-- -->
 
 ``` r
 chisq.pdf(params=c(df=10),probs=c(.95,1))
 ```
 
-![](figures/chisqPDF-3.png)<!-- -->
+![Probability Density Function](figures/chisqPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 chisq.cdf(params=c(df=10))
 ```
 
-![](figures/chisqCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/chisqCDF-1.png)<!-- -->
 
 ``` r
 chisq.cdf(params=c(df=10),limits=c(10))
 ```
 
-![](figures/chisqCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/chisqCDF-2.png)<!-- -->
 
 ``` r
 chisq.cdf(params=c(df=10),probs=c(.95,1))
 ```
 
-![](figures/chisqCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/chisqCDF-3.png)<!-- -->

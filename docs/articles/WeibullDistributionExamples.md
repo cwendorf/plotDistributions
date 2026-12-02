@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 weibull.pdf(params = c(shape = 2, scale = 1))
 ```
 
-![](figures/weibullPDF-1.png)<!-- -->
+![Probability Density Function](figures/weibullPDF-1.png)<!-- -->
 
 ``` r
 weibull.pdf(params = c(shape = 2, scale = 1), limits = c(.5, 1.5))
 ```
 
-![](figures/weibullPDF-2.png)<!-- -->
+![Probability Density Function](figures/weibullPDF-2.png)<!-- -->
 
 ``` r
 weibull.pdf(params = c(shape = 2, scale = 1), probs = c(.2, .8))
 ```
 
-![](figures/weibullPDF-3.png)<!-- -->
+![Probability Density Function](figures/weibullPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 weibull.cdf(params = c(shape = 2, scale = 1))
 ```
 
-![](figures/weibullCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/weibullCDF-1.png)<!-- -->
 
 ``` r
 weibull.cdf(params = c(shape = 2, scale = 1), limits = c(.5, 1.5))
 ```
 
-![](figures/weibullCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/weibullCDF-2.png)<!-- -->
 
 ``` r
 weibull.cdf(params = c(shape = 2, scale = 1), probs = c(.2, .8))
 ```
 
-![](figures/weibullCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/weibullCDF-3.png)<!-- -->

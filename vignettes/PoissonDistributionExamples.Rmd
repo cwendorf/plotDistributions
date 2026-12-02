@@ -35,7 +35,7 @@ revised_toc(thisfile, base_level = 3, toc_depth = 1)
 ### Probability Density Function
 
 Get Probability Density Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,poisPDF}
+```{r,poisPDF, fig.alt="Probability Density Function"}
 pois.pdf(params = c(lambda = 4))
 pois.pdf(params = c(lambda = 4), limits = c(2, 6))
 pois.pdf(params = c(lambda = 4), probs = c(.2, .8))
@@ -44,7 +44,7 @@ pois.pdf(params = c(lambda = 4), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get Cumulative Distribution Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,poisCDF}
+```{r,poisCDF, fig.alt="Cumulative Distribution Function"}
 pois.cdf(params = c(lambda = 4))
 pois.cdf(params = c(lambda = 4), limits = c(2, 6))
 pois.cdf(params = c(lambda = 4), probs = c(.2, .8))

@@ -35,7 +35,7 @@ revised_toc(thisfile, base_level = 3, toc_depth = 1)
 ### Probability Density Function
 
 Get Probability Density Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,logisPDF}
+```{r,logisPDF, fig.alt="Probability Density Function"}
 logis.pdf(params = c(location = 0, scale = 1))
 logis.pdf(params = c(location = 0, scale = 1), limits = c(-1, 1))
 logis.pdf(params = c(location = 0, scale = 1), probs = c(.2, .8))
@@ -44,7 +44,7 @@ logis.pdf(params = c(location = 0, scale = 1), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get Cumulative Distribution Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,logisCDF}
+```{r,logisCDF, fig.alt="Cumulative Distribution Function"}
 logis.cdf(params = c(location = 0, scale = 1))
 logis.cdf(params = c(location = 0, scale = 1), limits = c(-1, 1))
 logis.cdf(params = c(location = 0, scale = 1), probs = c(.2, .8))

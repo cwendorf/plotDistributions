@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 gamma.pdf(params = c(shape = 3, rate = 1))
 ```
 
-![](figures/gammaPDF-1.png)<!-- -->
+![Probability Density Function](figures/gammaPDF-1.png)<!-- -->
 
 ``` r
 gamma.pdf(params = c(shape = 3, rate = 1), limits = c(1, 4))
 ```
 
-![](figures/gammaPDF-2.png)<!-- -->
+![Probability Density Function](figures/gammaPDF-2.png)<!-- -->
 
 ``` r
 gamma.pdf(params = c(shape = 3, rate = 1), probs = c(.2, .8))
 ```
 
-![](figures/gammaPDF-3.png)<!-- -->
+![Probability Density Function](figures/gammaPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 gamma.cdf(params = c(shape = 3, rate = 1))
 ```
 
-![](figures/gammaCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/gammaCDF-1.png)<!-- -->
 
 ``` r
 gamma.cdf(params = c(shape = 3, rate = 1), limits = c(1, 4))
 ```
 
-![](figures/gammaCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/gammaCDF-2.png)<!-- -->
 
 ``` r
 gamma.cdf(params = c(shape = 3, rate = 1), probs = c(.2, .8))
 ```
 
-![](figures/gammaCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/gammaCDF-3.png)<!-- -->

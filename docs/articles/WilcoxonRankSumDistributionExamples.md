@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 wilcox.pdf(params = c(m = 6, n = 7))
 ```
 
-![](figures/wilcoxPDF-1.png)<!-- -->
+![Probability Density Function](figures/wilcoxPDF-1.png)<!-- -->
 
 ``` r
 wilcox.pdf(params = c(m = 6, n = 7), limits = c(10, 25))
 ```
 
-![](figures/wilcoxPDF-2.png)<!-- -->
+![Probability Density Function](figures/wilcoxPDF-2.png)<!-- -->
 
 ``` r
 wilcox.pdf(params = c(m = 6, n = 7), probs = c(.2, .8))
 ```
 
-![](figures/wilcoxPDF-3.png)<!-- -->
+![Probability Density Function](figures/wilcoxPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 wilcox.cdf(params = c(m = 6, n = 7))
 ```
 
-![](figures/wilcoxCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/wilcoxCDF-1.png)<!-- -->
 
 ``` r
 wilcox.cdf(params = c(m = 6, n = 7), limits = c(10, 25))
 ```
 
-![](figures/wilcoxCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/wilcoxCDF-2.png)<!-- -->
 
 ``` r
 wilcox.cdf(params = c(m = 6, n = 7), probs = c(.2, .8))
 ```
 
-![](figures/wilcoxCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/wilcoxCDF-3.png)<!-- -->

@@ -16,19 +16,19 @@ limits, and probability limits, respectively.
 norm.pdf()
 ```
 
-![](figures/normPDF-1.png)<!-- -->
+![Probability Density Function](figures/normPDF-1.png)<!-- -->
 
 ``` r
 norm.pdf(limits=c(1,Inf))
 ```
 
-![](figures/normPDF-2.png)<!-- -->
+![Probability Density Function](figures/normPDF-2.png)<!-- -->
 
 ``` r
 norm.pdf(probs=c(.025,.975))
 ```
 
-![](figures/normPDF-3.png)<!-- -->
+![Probability Density Function](figures/normPDF-3.png)<!-- -->
 
 ### Cumulative Distribution Function
 
@@ -39,16 +39,16 @@ numeric limits, and probability limits, respectively.
 norm.cdf()
 ```
 
-![](figures/normCDF-1.png)<!-- -->
+![Cumulative Distribution Function](figures/normCDF-1.png)<!-- -->
 
 ``` r
 norm.cdf(limits=c(1,Inf))
 ```
 
-![](figures/normCDF-2.png)<!-- -->
+![Cumulative Distribution Function](figures/normCDF-2.png)<!-- -->
 
 ``` r
 norm.cdf(probs=c(.025,.975))
 ```
 
-![](figures/normCDF-3.png)<!-- -->
+![Cumulative Distribution Function](figures/normCDF-3.png)<!-- -->
