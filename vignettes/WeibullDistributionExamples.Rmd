@@ -35,7 +35,7 @@ revised_toc(thisfile, base_level = 3, toc_depth = 1)
 ### Probability Density Function
 
 Get Probability Density Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,weibullPDF, fig.alt="Probability Density Function"}
+```{r,weibullPDF}
 weibull.pdf(params = c(shape = 2, scale = 1))
 weibull.pdf(params = c(shape = 2, scale = 1), limits = c(.5, 1.5))
 weibull.pdf(params = c(shape = 2, scale = 1), probs = c(.2, .8))
@@ -44,7 +44,7 @@ weibull.pdf(params = c(shape = 2, scale = 1), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get Cumulative Distribution Function plots that specify no limits, numeric limits, and probability limits, respectively.
-```{r,weibullCDF, fig.alt="Cumulative Distribution Function"}
+```{r,weibullCDF}
 weibull.cdf(params = c(shape = 2, scale = 1))
 weibull.cdf(params = c(shape = 2, scale = 1), limits = c(.5, 1.5))
 weibull.cdf(params = c(shape = 2, scale = 1), probs = c(.2, .8))

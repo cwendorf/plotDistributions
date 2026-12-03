@@ -36,7 +36,7 @@ In these examples, `ncp` is the noncentrality parameter. When `ncp = 0`, the dis
 ### Probability Density Function
 
 Get noncentral Student's t Probability Density Function plots using `ncp` in `params`.
-```{r,ntPDF, fig.alt="Probability Density Function"}
+```{r,ntPDF}
 t.pdf(params = c(df = 15, ncp = 2))
 t.pdf(params = c(df = 15, ncp = 2), limits = c(0, 3))
 t.pdf(params = c(df = 15, ncp = 2), probs = c(.2, .8))
@@ -45,7 +45,7 @@ t.pdf(params = c(df = 15, ncp = 2), probs = c(.2, .8))
 ### Cumulative Distribution Function
 
 Get noncentral Student's t Cumulative Distribution Function plots using `ncp` in `params`.
-```{r,ntCDF, fig.alt="Cumulative Distribution Function"}
+```{r,ntCDF}
 t.cdf(params = c(df = 15, ncp = 2))
 t.cdf(params = c(df = 15, ncp = 2), limits = c(0, 3))
 t.cdf(params = c(df = 15, ncp = 2), probs = c(.2, .8))
